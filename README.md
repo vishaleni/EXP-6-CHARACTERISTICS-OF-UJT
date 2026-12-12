@@ -14,6 +14,8 @@ UJT is the Uni Junction Transistor. It is a three-terminal device. The three ter
 Due to the existing PN junction, there will be a voltage drop. If voltage is applied to the emitter, the device will not turn on until the input voltage is less than the drop across the diode plus the drop at the variable resistance R1.
 When the device is turned on, holes move from emitter to base resulting in a current flow. Due to the sudden increase in charge concentration in the base region, conductivity increases. This causes a drop at base 1. If we further increase the emitter voltage, the device undergoes saturation. Hence UJT has three operating regions: (i) cut-off region, (ii) negative resistance region and (iii) saturation region.
 4. CIRCUIT DIAGRAM
+<img width="736" height="832" alt="image" src="https://github.com/user-attachments/assets/d23d9d95-e54e-45e4-a66d-6a1dfcd225d3" />
+
  
 Reference circuit diagram reproduced from the supplied record.
 5. UJT EQUIVALENT CIRCUIT
@@ -36,6 +38,7 @@ Find the value of VP from the graph and calculate η. Similarly, determine the i
 9. OBSERVATION
 
 Simulation Results:
+<img width="690" height="541" alt="image" src="https://github.com/user-attachments/assets/5d4f644f-f3fd-49ac-b0a1-438199c9ce99" />
 
 
 
@@ -60,6 +63,8 @@ VE (V)	IE (mA)	VE (V)	IE (mA)
 			
 			
 10. CALCULATION
+<img width="700" height="830" alt="image" src="https://github.com/user-attachments/assets/626ee834-f179-445b-8667-296eb2dfe9b9" />
+
 
 
 
